@@ -6,15 +6,16 @@
 		"android": "2.2091",
 		"ios": "2.2091"
 	},
-	"version": "v2.5.0",
-	"id": "crewly.comboburst",
-	"name": "Combo Burst",
-	"developer": "crewly",
-	"description": "Characters cheer you on during gameplay!",
-	"links": {
-		"source": "https://github.com/crewly/comboBurst"
+		"version": "v1.0.0",
+	"id": "crown191.catburst",
+	"name": "Cat Burst",
+	"developer": "RealFloppa",
+	"description": "Cats cheer you on during gameplay! (Cat version of Combo Burst by crewly)",
+		"links": {
+		"source": "https://github.com"
 	},
 	"tags": ["customization", "gameplay", "joke"],
+	
 	"resources": {
 		"sprites": [
 			"resources/*.png"
