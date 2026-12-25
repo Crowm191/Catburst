@@ -1,28 +1,21 @@
-# Combo Burst
+# Catburst
 
-Have any character cheer on you as you get further in the level!  
-Inspired by osu's combo burst.
+A Geometry Dash mod that brings feline hype moments to your runs—popping up cat overlays and audio cues as your progress climbs.
 
-Art and SFX belong to their respective owners.
+fork Made with combo burst source code
 
-# Sprite Packs
+Credit goes to the respective creators for any borrowed art or SFX.
 
-Available Spritepacks: Anime, Meme, Custom
+## Cast & Packs
+Swap between bundled sets like **House Cats**, **Reaction Memes**, or your own **Custom** roster.
 
-## Custom Sprites
-If you want to add your own sprites, create a folder in the mod's save folder named "custom-sprite" and add your sprites there.  
+### Adding Your Own Cats
+Drop your entries inside the mod's save folder using sequential pairs:
+1. `cat-1.png` (or `.gif`) — Visual frame shown on trigger
+2. `cat-1.ogg` (or `.wav`) — Sound cue played alongside it
 
-Each character must have two files:
-1. `comboburst-1.png` - The sprite that will be displayed. (.png, .jpg, .jpeg, .qoi, .gif, .webp, .jxl)
-2. `comboburst-1.wav` - The sound that will be played. (.wav, .ogg, mp3, etc.)
+Numbering starts at `1` (`cat-1`, `cat-2`, etc.) so the loader can scan them in order.
 
-All sprites with a running number starting from 1 will be loaded.
-(Example: `comboburst-1.png`, `comboburst-2.gif`, `comboburst-3.webp`, etc.)
-
-Check out the [repository](https://github.com/crewly/comboBurst) for a more detailed explanation and a template
-
-A YouTube tutorial is also available [here](https://www.youtube.com/watch?v=Wx0gls0S7ss). (Slightly outdated but still works.)
-
-Mod save folder location:  
-Android: `.\Geode\save\geode\mods\crewly.comboburst\`  
-Windows: `%localappdata%\GeometryDash\geode\mods\crewly.comboburst\`  
+## Save Paths
+* Android: `./Geode/save/geode/mods/<your-mod-id>/...`
+* Windows: `%localappdata%\GeometryDash\geode\mods\...`
